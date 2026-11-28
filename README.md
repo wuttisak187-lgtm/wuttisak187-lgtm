@@ -1,16 +1,36 @@
-## Hi there 👋
+# 1951DEN | Project Engineer
+### Real site work. Ready-to-use.
+### Engineering • Knowledge • Better Future
 
-<!--
-**wuttisak187-lgtm/wuttisak187-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I help Industrial Plant Project Engineers control projects with ready-to-use documents, not theory.
 
-Here are some ideas to get you started:
+## Industrial Plant Project Control Toolkit - $49
+Excel + Word + PDF Toolkit for project control.
+BOQ + Project Control, ready to use on real site work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Get the Toolkit here: https://1951den.gumroad.com/l/npxiys
+
+## What is inside
+- **Digital Document Control** - Centralized control, standard process, compliance ready for Palm Oil Mill projects
+- **Diagram Design Master** - Template for clear engineering diagrams
+- **VoiceStudio** - Capture site voice notes to clean documents
+- **Claude-Mem AI Knowledge Management** - Keep project knowledge searchable and reusable
+
+## Who is this for
+- Project Engineers in Industrial Plants
+- Palm Oil Mill Project Teams
+- Engineers who need documents that are complete in one file and work on site
+
+## Why 1951DEN
+Designed by an engineer, for engineers.
+Complete documents, finish in one file, work faster with higher efficiency.
+
+## Open for opportunities
+- Collaboration
+- Consultation
+- Project Document System Setup
+
+📩 Contact: Instagram @1951den.engineer_skills_tech
+🛒 Toolkit: https://1951den.gumroad.com/l/npxiys
+
+© 2026 1951DEN
